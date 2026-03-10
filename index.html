@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Giải Mã Làng Nghề</title>
+  <title>Giải Mã HÌNH NÓN</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
   <style>
@@ -49,13 +49,13 @@
     <div class="header-wrapper">
         <img src="https://lh3.googleusercontent.com/u/0/d/1pvgGXoH3PeMQsKQz1SN7R02gTudoNvHR" alt="Logo" class="logo-img">
         <div class="title-content">
-            <h1 class="font-title">CHỦ ĐỀ 7: TÌM HIỂU CÁC LÀNG NGHỀ TRUYỀN THỐNG Ở VIỆT NAM</h1>
+            <h1 class="font-title">BÀI 2. HÌNH NÓN (TIẾT 1)</h1>
         </div>
     </div>
 
     <div id="start-screen" class="flex-grow flex flex-col items-center justify-center p-6 text-center">
       <div class="text-7xl mb-4 animate-bounce">🏺</div>
-      <h1 class="text-5xl md:text-6xl font-black font-title gradient-text mb-6">SỨ GIẢ LÀNG NGHỀ</h1>
+      <h1 class="text-5xl md:text-6xl font-black font-title gradient-text mb-6">GIẢI MÃ HÌNH NÓN</h1>
       <button onclick="startGame()" class="text-2xl font-bold py-4 px-10 rounded-full text-gray-900 bg-gradient-to-r from-yellow-400 to-orange-500 shadow-xl hover:scale-105 transition-all">
         🚀 BẮT ĐẦU CHƠI
       </button>
@@ -94,31 +94,12 @@
 
   <script>
 const questions = [
-  { 
-    q: "Biện pháp quan trọng nhất để giữ gìn nghề truyền thống là gì?", 
-    a: ["A. Triển lãm", "B. Truyền nghề", "C. Quảng bá", "D. Hướng nghiệp"], 
-    c: 1 
-  },
-  { 
-    q: "Lợi ích của việc tổ chức các hội thi nghề truyền thống là gì?", 
-    a: ["A. Giao lưu", "B. Quảng bá", "C. Tôn vinh", "D. Tất cả đúng"], 
-    c: 1 
-  },
-  { 
-    q: "Tại sao cần khuyến khích cộng đồng sử dụng các sản phẩm làng nghề?", 
-    a: ["A. Tạo đầu ra cho sản phẩm", "B. Góp phần bảo tồn văn hóa.", "C. Tăng thu nhập cho người dân.", "D. Tất cả các phương án trên."], 
-    c: 3 
-  },
-  { 
-    q: "Thái độ tốt nhất khi tham gia thực hành các nghề truyền thống là gì?", 
-    a: ["A. Tỉ mỉ, cẩn thận từng công đoạn.", "B. Làm nhanh cho xong việc.", "C. Nhờ bạn làm hộ phần khó.", "D. Bỏ dở khi thấy phức tạp"], 
-    c: 0 
-  },
-  { 
-    q: "Học sinh lớp 6 có thể góp phần giữ gìn làng nghề bằng cách nào?", 
-    a: ["A. Chỉ xem chứ không tham gia.", "B. Chỉ mua sản phẩm khi cần.", "C. Tuyên truyền và sáng tạo sản phẩm.", "D. Không cần làm gì vì còn nhỏ"], 
-    c: 2 
-  }
+  { q: "Quay tam giác vuông quanh 1 cạnh góc vuông tạo ra hình gì?", a: ["Hình nón", "Hình trụ", "Hình cầu", "Hình hộp"], c: "Hình nón" },
+            { q: "Khoảng cách từ đỉnh đến tâm đáy gọi là gì?", a: ["Chiều cao", "Đường sinh", "Bán kính", "Trục"], c: "Chiều cao" },
+            { q: "Hệ thức đúng liên hệ r, h, l là?", a: ["l² = r² + h²", "l = r + h", "h² = r² + l²", "r = l + h"], c: "l² = r² + h²" },
+            { q: "Cho r = 3, h = 4. Độ dài đường sinh l là?", a: ["5", "7", "25", "1"], c: "5" },
+            { q: "Khi cắt một hình quạt tròn từ một tấm bìa hình tròn (bán kính R=15 cm) để cuộn thành một chiếc nón có đường kính đáy 18 cm. Chiều cao h của nón là?", a: ["10cm", "12cm", "9cm", "11cm"], c: "12cm" },
+    
   ];
 
     let currentIdx = 0, score = 0, timer = 20, interval, canAnswer = true, selectedIdx = null; 
